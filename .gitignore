@@ -1,0 +1,10 @@
+/[Vv]s/
+/[Uu]serSettings/
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Ll]ogs/
+*.csproj
+*.sln
+*.slnx
